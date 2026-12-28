@@ -1,0 +1,210 @@
+{
+  "name": "video-production-suite",
+  "total_skills": 34,
+  "skills": [
+    {
+      "name": "cartoon-audio-short",
+      "category": "2D & Storytelling",
+      "runtime": "Native 2D MP4 or Colab 3D cards",
+      "description": "Make a vertical animated cartoon short with flat 2D bean-head stickman characters, plum-ink outlines, and synthesized music/SFX at half the voice level."
+    },
+    {
+      "name": "cartoon-history-2d",
+      "category": "2D & Storytelling",
+      "runtime": "Native 2D / Chromium",
+      "description": "60-75s vertical 2D cartoon history Short in a polished vector look (white round heads, shiny eyes, patterned costumes, word-pop captions)."
+    },
+    {
+      "name": "dan-koe",
+      "category": "2D & Storytelling",
+      "runtime": "Native 2D / WebGL",
+      "description": "Minimal black-and-white line art reel: one white dot grows into a hairline tree splitting at every step with calm lowercase lines."
+    },
+    {
+      "name": "graph",
+      "category": "2D & Storytelling",
+      "runtime": "Native 2D / HTML",
+      "description": "Minimal line-graph reel animation: smooth line draws itself while a big stat counter climbs to the final value."
+    },
+    {
+      "name": "kurzgesagt",
+      "category": "2D & Storytelling",
+      "runtime": "Native 2D / HTML",
+      "description": "Kurzgesagt-style flat-vector space explainer shot with deep navy-purple space, glowing planets, rounded tags, and clean captions."
+    },
+    {
+      "name": "minimalistic-graphics",
+      "category": "2D & Storytelling",
+      "runtime": "Native 2D / HTML",
+      "description": "Minimal black-and-white line art reel: thin outlined steps rise one by one while a white dot hops up into an orbit."
+    },
+    {
+      "name": "vox",
+      "category": "2D & Storytelling",
+      "runtime": "Native 2D / HTML",
+      "description": "Vox-style paper-collage explainer shot: folded paper map, halftone cut-outs, red yarn, bold label strips, and highlighter swipe."
+    },
+    {
+      "name": "breakdown",
+      "category": "3D & Game-Era",
+      "runtime": "Colab GPU / Three.js",
+      "description": "3D exploded-view animation: device comes apart layer by layer with thin leader lines and labels."
+    },
+    {
+      "name": "exploded-view",
+      "category": "3D & Game-Era",
+      "runtime": "Colab GPU / Three.js",
+      "description": "Interactive 3D explainer in three.js with staged exploded slider, x-ray shells, section cuts, and pinned leader labels."
+    },
+    {
+      "name": "low-poly",
+      "category": "3D & Game-Era",
+      "runtime": "Colab GPU / Native SW 3D",
+      "description": "PS1/N64-era low-poly 3D animation with chunky pixels, wobbly vertices, dithering, warm lighting, and yellow outlined captions."
+    },
+    {
+      "name": "map-route",
+      "category": "3D & Game-Era",
+      "runtime": "Colab GPU / Three.js",
+      "description": "3D map route reel: clean white city, coloured route draws itself while camera follows, bouncing pin, and ETA card."
+    },
+    {
+      "name": "minecraft",
+      "category": "3D & Game-Era",
+      "runtime": "Colab GPU / Three.js",
+      "description": "Minecraft-style blocky voxel animation: builds block-by-block with bounce, procedural 16x16 textures, smoke, and pixel text."
+    },
+    {
+      "name": "ps2",
+      "category": "3D & Game-Era",
+      "runtime": "Colab GPU / Three.js",
+      "description": "PS2-era (2001-2005) game scene reel: soft low-res 3D, wet neon streets, fog, interlace lines, and radar/wanted HUD."
+    },
+    {
+      "name": "render-reel",
+      "category": "3D & Game-Era",
+      "runtime": "Colab GPU / Three.js",
+      "description": "Short 3D motion-in-process product reel cutting through studio looks, finish swaps, scan lines, and wireframe reveals."
+    },
+    {
+      "name": "short-2d-in-3d",
+      "category": "3D & Game-Era",
+      "runtime": "Colab GPU / Three.js",
+      "description": "30-45s vertical '2D in 3D' true-story Short: flat 2D puppet characters acting inside real 3D sets."
+    },
+    {
+      "name": "sims",
+      "category": "3D & Game-Era",
+      "runtime": "Colab GPU / Three.js",
+      "description": "2004 life-sim style cutaway house reel with floating crystal, glossy need bars, and pop-up game message."
+    },
+    {
+      "name": "threejs-scene",
+      "category": "3D & Game-Era",
+      "runtime": "Colab GPU / Three.js",
+      "description": "Real-time 3D websites/scenes in three.js from code alone with procedural geometry, sky/sun, soft shadows, and bloom."
+    },
+    {
+      "name": "zach-3d-films",
+      "category": "3D & Game-Era",
+      "runtime": "Colab GPU / Three.js",
+      "description": "9:16 3D cartoon 'what if' explainer short (procedural characters, slow-mo impacts, red force ripple, 1-3 word captions)."
+    },
+    {
+      "name": "zach-d-films",
+      "category": "3D & Game-Era",
+      "runtime": "Colab GPU / Three.js",
+      "description": "Alias for zach-3d-films: 9:16 3D cartoon 'what if' explainer short in code with three.js."
+    },
+    {
+      "name": "anime-edit",
+      "category": "AMV, VFX & Shaders",
+      "runtime": "Native MP4 (FFmpeg/CV)",
+      "description": "Pro anime fight edits & AMVs: beat/accent sync, kinetic captions, text behind characters, cutouts, flashes, and RIFE slow-mo."
+    },
+    {
+      "name": "roblox-vfx",
+      "category": "AMV, VFX & Shaders",
+      "runtime": "Roblox Studio / Ref",
+      "description": "Roblox VFX and combat effects: wind, slash, pillar, impact, aura, crater, hit-stop, and camera shake."
+    },
+    {
+      "name": "shader-art-coding",
+      "category": "AMV, VFX & Shaders",
+      "runtime": "Colab GPU / WebGL2",
+      "description": "Procedural GLSL fragment shaders (Shadertoy & WebGL2): SDF raymarching, terrain, water, clouds, and multipass feedback."
+    },
+    {
+      "name": "aftereffects-py-aep",
+      "category": "Motion, Web & Pipeline",
+      "runtime": "Local / AE",
+      "description": "Edit, inspect, create, and validate After Effects .aep projects offline with py-aep."
+    },
+    {
+      "name": "alpha-cutout",
+      "category": "Motion, Web & Pipeline",
+      "runtime": "Local / FFmpeg",
+      "description": "Chroma-plate keying to deliver stacked-alpha MP4, VP9 alpha WebM, or keyed WebP sequences."
+    },
+    {
+      "name": "anthropic",
+      "category": "Motion, Web & Pipeline",
+      "runtime": "Colab GPU / WebGL",
+      "description": "Quiet film-like 'locked horizon' match-cut reel using procedural shaders across changing worlds."
+    },
+    {
+      "name": "cursor-rig",
+      "category": "Motion, Web & Pipeline",
+      "runtime": "Web / Canvas",
+      "description": "Illustrated character head-turn pose grid that follows the cursor smoothly with spring physics and blinking."
+    },
+    {
+      "name": "ffmpeg-skill",
+      "category": "Motion, Web & Pipeline",
+      "runtime": "Native MP4 (FFmpeg)",
+      "description": "One-command video/audio edit with self-check: cut, join, crossfade, 9:16 crop, captions, loudness, and compression."
+    },
+    {
+      "name": "frame-capture",
+      "category": "Motion, Web & Pipeline",
+      "runtime": "Colab GPU / Chromium",
+      "description": "Virtual-clock 60fps MP4 recorder for WebGL/Three.js/Canvas/CSS pages plus side-by-side comparisons."
+    },
+    {
+      "name": "hyperframes",
+      "category": "Motion, Web & Pipeline",
+      "runtime": "Chromium / MP4",
+      "description": "HTML-to-video render contract and workflow for launch films, explainers, charts, captions, and overlays."
+    },
+    {
+      "name": "motion-assets",
+      "category": "Motion, Web & Pipeline",
+      "runtime": "Asset planning",
+      "description": "Plan and generate cohesive AI hero images, start/end frames, and loops with prompt/cost logging."
+    },
+    {
+      "name": "scroll-film",
+      "category": "Motion, Web & Pipeline",
+      "runtime": "Web / Scroll",
+      "description": "Scroll-scrubbed pinned video sections with seamless clip chaining, phone budgets, and reduced motion."
+    },
+    {
+      "name": "site-check",
+      "category": "Motion, Web & Pipeline",
+      "runtime": "Local / Chromium",
+      "description": "Headless browser QA across desktop/tablet/phone in Chromium & WebKit with frame-time and WebGL checks."
+    },
+    {
+      "name": "google-colab",
+      "category": "Compute & Transcription",
+      "runtime": "Colab CLI / GPU",
+      "description": "Provision, sync, run, and cleanly tear down Colab cloud GPUs (T4/L4/A100) with zero-idle-burn accounting."
+    },
+    {
+      "name": "openai-whisper",
+      "category": "Compute & Transcription",
+      "runtime": "Local CPU/GPU",
+      "description": "Local speech-to-text transcription and timestamps with Whisper CLI (no API key)."
+    }
+  ]
+}
